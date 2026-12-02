@@ -1,0 +1,181 @@
+{
+  "nbformat": 4,
+  "nbformat_minor": 0,
+  "metadata": {
+    "colab": {
+      "provenance": [],
+      "authorship_tag": "ABX9TyPFmpz4orvB487B0L8S9E6O",
+      "include_colab_link": true
+    },
+    "kernelspec": {
+      "name": "python3",
+      "display_name": "Python 3"
+    },
+    "language_info": {
+      "name": "python"
+    }
+  },
+  "cells": [
+    {
+      "cell_type": "markdown",
+      "metadata": {
+        "id": "view-in-github",
+        "colab_type": "text"
+      },
+      "source": [
+        "<a href=\"https://colab.research.google.com/github/kubireddigunasekhar24ece-glitch/Jjj/blob/main/MLDLEXP%201\" target=\"_parent\"><img src=\"https://colab.research.google.com/assets/colab-badge.svg\" alt=\"Open In Colab\"/></a>"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "execution_count": 2,
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "M-IqDDesMyHu",
+        "outputId": "d7497389-b175-4c13-b28e-f424dd49c4b0"
+      },
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Hello, World!\n"
+          ]
+        }
+      ],
+      "source": [
+        "print(\"Hello, World!\")\n"
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "print(\"Welcome to Machine Learning Laboratory\")\n",
+        "print(\"Course Code: 23EC9203\")\n",
+        "print(\"Department: Electronics and Communication Engineering\")\n",
+        "print(\"My First Python Program\")\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "fEe1dkz1OS7V",
+        "outputId": "a3f54fc4-c461-4e14-db46-1c2caf07fcb0"
+      },
+      "execution_count": 3,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Welcome to Machine Learning Laboratory\n",
+            "Course Code: 23EC9203\n",
+            "Department: Electronics and Communication Engineering\n",
+            "My First Python Program\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "\n",
+        "\n",
+        "print(\"Hello Students\")\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "9SzIrbO6Oqwk",
+        "outputId": "ba952108-5c76-4a64-8d92-4d9d85e22116"
+      },
+      "execution_count": 5,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Hello Students\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "name = \"gunasekhar\"\n",
+        "age = 20\n",
+        "percentage = 85.5\n",
+        "\n",
+        "print(name)\n",
+        "print(age)\n",
+        "print(percentage)\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "eVZVuRAEO6g8",
+        "outputId": "537505ba-e45a-4ab2-9bb3-8beca2ed2e9d"
+      },
+      "execution_count": 6,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "gunasekhar\n",
+            "20\n",
+            "85.5\n"
+          ]
+        }
+      ]
+    },
+    {
+      "cell_type": "code",
+      "source": [
+        "student_name = \"gunasekhar\"\n",
+        "age = 20\n",
+        "percentage = 87.5\n",
+        "is_student = True\n",
+        "\n",
+        "print(\"Student Name:\", student_name)\n",
+        "print(\"Age:\", age)\n",
+        "print(\"Percentage:\", percentage)\n",
+        "print(\"Is Student:\", is_student)\n",
+        "\n",
+        "print(type(student_name))\n",
+        "print(type(age))\n",
+        "print(type(percentage))\n",
+        "print(type(is_student))\n"
+      ],
+      "metadata": {
+        "colab": {
+          "base_uri": "https://localhost:8080/"
+        },
+        "id": "tkEnnJA_PTrr",
+        "outputId": "2a4f2de3-8de1-47fc-c6ba-34fe8c7417fe"
+      },
+      "execution_count": 7,
+      "outputs": [
+        {
+          "output_type": "stream",
+          "name": "stdout",
+          "text": [
+            "Student Name: gunasekhar\n",
+            "Age: 20\n",
+            "Percentage: 87.5\n",
+            "Is Student: True\n",
+            "<class 'str'>\n",
+            "<class 'int'>\n",
+            "<class 'float'>\n",
+            "<class 'bool'>\n"
+          ]
+        }
+      ]
+    }
+  ]
+}
